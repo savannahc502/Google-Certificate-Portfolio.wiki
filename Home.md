@@ -11,3 +11,12 @@ Projects included in this portfolio:
 * Documenting incidents with an incident handler’s journal 
 * Importing and parsing a text file in a security-related scenario
 * Revising my resume
+
+***
+# Foundations of Cybersecurity
+The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College. 
+
+## Portfolio Item #1: Professional Statement Draft
+My name is Savannah C, and I am a student at Champlain College studying Computer Networking & Cybersecurity with a minor in Digital Forensics. I have strong analytical skills, experience in communication and interpersonal conflict management, and a commitment to continuous learning. 
+
+My technical work experience includes (but is not limited to) system management and automation, Python basics, network monitoring, and cybersecurity fundamentals/tools. I am committed to protecting and promoting diversity and equity in the tech industry. I am currently engaging in opportunities that can help me hone in on a specialty in cybersecurity
