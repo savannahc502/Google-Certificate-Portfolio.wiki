@@ -24,9 +24,7 @@ The second course of this program provided materials to study various cybersecur
 
 ## Portfolio Item #2: Security Audit 
 Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
-
-[Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
-
-[Google/Coursera's Provided Risk Assessment.pdf](https://github.com/user-attachments/files/15907004/Botium.Toys_.Scope.goals.and.risk.assessment.report.pdf) (Risk assessment was provided in the course as material to base my security audit on). 
+* [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
+* [Google/Coursera's Provided Risk Assessment.pdf](https://github.com/user-attachments/files/15907004/Botium.Toys_.Scope.goals.and.risk.assessment.report.pdf) > (Risk assessment was provided in the course as material to base my security audit on). 
 
 
