@@ -24,3 +24,16 @@ The first course of this program provided an overview of cybersecurity terminolo
 My name is Savannah C, and I am a student at Champlain College studying Computer Networking & Cybersecurity with a minor in Digital Forensics. I have strong analytical skills, experience in communication and interpersonal conflict management, and a commitment to continuous learning. 
 
 My technical work experience includes (but is not limited to) system management and automation, Python basics, network monitoring, and cybersecurity fundamentals/tools. I am committed to protecting and promoting diversity and equity in the tech industry. I am currently engaging in opportunities that can help me hone in on a specialty in cybersecurity
+
+***
+# Play It Safe: Manage Security Risks
+The second course of this program provided materials to study various cybersecurity frameworks and tools that are used in the industry to mitigate risk and protect information. 
+* Frameworks: CISSP's eight security domains, CIA Triad, NIST Frameworks
+* Security Audits: Common internal elements, principles, and implementation of frameworks
+* Security Tools: SIEM dashboards, Vulnerability Scanners, and IDS 
+* Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
+
+## Portfolio Item #2: Security Audit 
+Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
+
+[Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
