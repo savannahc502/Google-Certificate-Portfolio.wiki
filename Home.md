@@ -29,3 +29,5 @@ Module two of this course provided a practice scenario and risk assessment so th
 * [Google/Coursera's Provided Risk Assessment.pdf](https://github.com/user-attachments/files/15907004/Botium.Toys_.Scope.goals.and.risk.assessment.report.pdf) > (Risk assessment was provided in the course as material to base my security audit on). 
 
 
+***
+# Connect and Protect: Networks and Network Security
