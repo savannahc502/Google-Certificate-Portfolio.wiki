@@ -20,6 +20,7 @@ The second course of this program provided materials to study various cybersecur
 * Frameworks: CISSP's eight security domains, CIA Triad, NIST Frameworks
 * Security Audits: Common internal elements, principles, and implementation of frameworks
 * Security Tools: SIEM dashboards & Logs, Vulnerability Scanners, and IDS 
+  - The course provided simulated, interactive SIEM dashboards to practice identifying threats in SIEM logs
 * Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
 
 ## Portfolio Item #2: Security Audit 
