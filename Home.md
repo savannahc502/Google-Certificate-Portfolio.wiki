@@ -19,7 +19,7 @@ My technical work experience includes (but is not limited to) system management 
 The second course of this program provided materials to study various cybersecurity frameworks and tools that are used in the industry to mitigate risk and protect information. 
 * Frameworks: CISSP's eight security domains, CIA Triad, NIST Frameworks
 * Security Audits: Common internal elements, principles, and implementation of frameworks
-* Security Tools: SIEM dashboards, Vulnerability Scanners, and IDS 
+* Security Tools: SIEM dashboards & Logs, Vulnerability Scanners, and IDS 
 * Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
 
 ## Portfolio Item #2: Security Audit 
