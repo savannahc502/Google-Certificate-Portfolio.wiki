@@ -5,17 +5,6 @@ I completed the ***Google Cybersecurity Professional Certificate*** between June
 
 _Image from Google Coursera_
 
-Projects included in this portfolio: 
-* Drafting a professional statement
-* Conducting a security audit
-* Analyzing network structure and security
-* Using Linux commands to manage file permissions
-* Applying filters to SQL queries
-* Identifying vulnerabilities for a small business
-* Documenting incidents with an incident handler’s journal 
-* Importing and parsing a text file in a security-related scenario
-* Revising my resume
-
 ***
 # Foundations of Cybersecurity
 The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College. 
