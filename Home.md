@@ -1,4 +1,4 @@
-# Welcome 
+# Google Cybersecurity Professional Certificate
 I completed the Google Cybersecurity Professional Certificate between June 2024 and November 2024. I was awarded a scholarship from the Women in Cybersecurity (WiCyS) organization that paid for the program. This wiki is a portfolio demonstrating my security education, skills, and knowledge. 
 
 ![image](https://github.com/savannahc502/SavC-Google-Certificate-Portfolio/assets/113316987/9c2bd3de-baf6-44cf-9f1b-c4cf5c24b797)
