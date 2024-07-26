@@ -31,3 +31,5 @@ Module two of this course provided a practice scenario and risk assessment so th
 
 ***
 # Connect and Protect: Networks and Network Security
+
+## Activity: Analyze Network Layer Communication
