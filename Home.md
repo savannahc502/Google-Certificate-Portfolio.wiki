@@ -32,3 +32,11 @@ Module two of this course provided a practice scenario and risk assessment so th
 This practice activity required analysis of a fictional cybersecurity incident in which details of the network traffic were provided. I wrote a
 Network Traffic Analysis Report based off of the fictional scenario. 
 * [Cybersecurity Incident Report Network Traffic Analysis.pdf](https://github.com/user-attachments/files/16642017/Cybersecurity.Incident.Report.Network.Traffic.Analysis.pdf)
+
+
+## Activity: Analyze Network Attacks
+I was given a fictional scenario involving a customer who experiences a security issue when accessing the company’s website. I had to identify the likely cause of the service interruption based on the provided information, explain the attack, and note the negative impact. 
+
+To complete the report, I had to read a provided Wireshark TCP/HTTP log and complete a basic incident report (the template was provided by Coursera). 
+* [Analyze Network Attacks Incident Report.pdf](https://github.com/user-attachments/files/16642461/Analyze.Network.Attacks.Incident.Report.pdf)
+
