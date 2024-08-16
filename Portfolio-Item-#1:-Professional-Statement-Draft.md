@@ -1,0 +1,3 @@
+My name is Savannah C, and I am a student at Champlain College studying Computer Networking & Cybersecurity with a minor in Digital Forensics. I have strong analytical skills, experience in communication and interpersonal conflict management, and a commitment to continuous learning. 
+
+My technical work experience includes (but is not limited to) system management and automation, Python basics, network monitoring, and cybersecurity fundamentals/tools. I am committed to protecting and promoting diversity and equity in the tech industry. I am currently engaging in opportunities that can help me hone in on a specialty in cybersecurity
