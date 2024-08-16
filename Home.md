@@ -23,11 +23,12 @@ The second course of this program provided materials to study various cybersecur
 
 ## Portfolio Item #2: Security Audit
 Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
-
 * [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
 
 ***
 # Connect and Protect: Networks and Network Security
 
 ## Activity: Analyze Network Layer Communication
-This practice activity required analysis of 
+This practice activity required analysis of a fictional cybersecurity incident in which details of the network traffic were provided. I wrote a
+Network Traffic Analysis Report based off of the fictional scenario. 
+* [Cybersecurity Incident Report Network Traffic Analysis.pdf](https://github.com/user-attachments/files/16642017/Cybersecurity.Incident.Report.Network.Traffic.Analysis.pdf)
