@@ -9,8 +9,8 @@ _Image from Google Coursera_
 # Foundations of Cybersecurity
 The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College. 
 
-[[Portfolio Item #1: Professional Statement Draft]]
-* A short, profession statement I utilized for my LinkedIn profile. 
+## [[Portfolio Item #1: Professional Statement Draft]]
+A short, professional statement I utilized for my LinkedIn profile. 
 
 ***
 # Play It Safe: Manage Security Risks
@@ -21,8 +21,8 @@ The second course of this program provided materials to study various cybersecur
   - The course provided simulated, interactive SIEM dashboards to practice identifying threats in SIEM logs
 * Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
 
-[[Portfolio Item #2: Security Audit]] 
-* Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
+## [[Portfolio Item #2: Security Audit]] 
+Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
 
 * [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
 * [Google/Coursera's Provided Risk Assessment.pdf](https://github.com/user-attachments/files/15907004/Botium.Toys_.Scope.goals.and.risk.assessment.report.pdf) > (Risk assessment was provided in the course as material to base my security audit on). 
