@@ -41,3 +41,6 @@ I was given a fictional cybersecurity scenario and completed an incident report.
 ## Portfolio Item: NIST Cybersecurity Framework & Incident Reporting
 The third portfolio item of this course required me to analyze a fictional network incident using the NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover) to create a brief cybersecurity incident report
 * [Portfolio Activity #3: Network Incident Report.pdf](https://github.com/user-attachments/files/16643116/Portfolio.Activity.3.pdf)
+
+***
+# Tools of the Trade: Linux and SQL
