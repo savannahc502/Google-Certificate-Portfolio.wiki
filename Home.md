@@ -18,7 +18,7 @@ The second course of this program provided materials to study various cybersecur
   - The course provided simulated, interactive SIEM dashboards to practice identifying threats in SIEM logs
 * Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
 
-## Portfolio Item #2: Security Audit
+## Portfolio Item: Security Audit
 Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
 * [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
 
@@ -38,6 +38,6 @@ I was given a fictional cybersecurity scenario and completed an incident report.
 I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**tcpdump log**_ and complete a short incident report. 
 * [Cybersecurity Incident Report Apply OS Hardening Techniques.pdf](https://github.com/user-attachments/files/16642930/Cybersecurity.Incident.Report.Apply.OS.Hardening.Techniques.pdf)
 
-## Portfolio Item #3: NIST Cybersecurity Framework & Incident Reporting
+## Portfolio Item: NIST Cybersecurity Framework & Incident Reporting
 The third portfolio item of this course required me to analyze a fictional network incident using the NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover) to create a brief cybersecurity incident report
 * [Portfolio Activity #3: Network Incident Report.pdf](https://github.com/user-attachments/files/16643116/Portfolio.Activity.3.pdf)
