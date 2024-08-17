@@ -27,6 +27,11 @@ Module two of this course provided a practice scenario and risk assessment so th
 
 ***
 # Connect and Protect: Networks and Network Security
+The second course of this program provided materials and activities to study networks and security measures used in the industry to mitigate risk and protect information. Topics covered include:
+* Structure of a network
+* Network Protocols
+* Network Attacks
+* Security Hardening
 
 ## Activity: Analyze Network Attacks
 I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**Wireshark TCP/HTTP log**_ and complete a short incident report. 
@@ -35,3 +40,6 @@ I was given a fictional cybersecurity scenario and completed an incident report.
 ## Activity: Apply OS Hardening Techniques
 I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**tcpdump log**_ and complete a short incident report. 
 * [Cybersecurity Incident Report Apply OS Hardening Techniques.pdf](https://github.com/user-attachments/files/16642930/Cybersecurity.Incident.Report.Apply.OS.Hardening.Techniques.pdf)
+
+## Portfolio Item #3: NIST Cybersecurity Framework & Incident Reporting
+The third portfolio item of this course required me to analyze a fictional network incident using the NIST Cybersecurity Framework to create a brief cybersecurity incident report. 
