@@ -9,9 +9,6 @@ _Image from Google Coursera_
 # Foundations of Cybersecurity
 The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College. 
 
-## [[Portfolio Item #1: Professional Statement Draft]]
-A short, professional statement I utilized for my LinkedIn profile. 
-
 ***
 # Play It Safe: Manage Security Risks
 The second course of this program provided materials to study various cybersecurity frameworks and tools that are used in the industry to mitigate risk and protect information. 
