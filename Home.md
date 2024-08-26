@@ -45,3 +45,7 @@ The third portfolio item of this course required me to analyze a fictional netwo
 ***
 # Tools of the Trade: Linux and SQL
 Course four provided an overview of operating systems and their relationship to applications & hardware. Additionally, I completed labs and readings on the Linux OS/CLI and used SQL to query databases. 
+
+## Portfolio Item: File Permissions in Linux
+The fourth portfolio item of the course required a demonstration of basic Linux commands. 
+* 
