@@ -47,5 +47,6 @@ The third portfolio item of this course required me to analyze a fictional netwo
 Course four provided an overview of operating systems and their relationship to applications & hardware. Additionally, I completed labs and readings on the Linux OS/CLI and used SQL to query databases. 
 
 ## Portfolio Item: File Permissions in Linux
-The fourth portfolio item of the course required a demonstration of basic Linux commands. I have worked with Linux commands before and completed a similar, more detailed version of the assignment in a previous class. Therefore, I have chosen to include this exemplar instead as my portfolio item. 
-* [SYS 255 Linux Assignment](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Linux-Assignment)
+The fourth portfolio item of the course required a demonstration of basic Linux commands. I have worked with Linux commands before and completed a similar, more detailed version of the assignment in a previous class. Therefore, I have chosen to include two lab assignments as my exemplars as my portfolio items. 
+* [SYS 255 Linux Commands Assignment](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Linux-Assignment)
+* [SYS 255 Linux File Permissions](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Linux-File-Permissions)
