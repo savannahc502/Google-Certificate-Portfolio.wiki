@@ -50,3 +50,9 @@ Course four provided an overview of operating systems and their relationship to 
 The fourth portfolio item of the course required a demonstration of basic Linux commands. I have worked with Linux commands before and completed similar, more detailed versions of the assignment in a previous class. Therefore, I have included two exemplar lab assignments as my portfolio items. 
 * [SYS 255 Linux Commands Assignment](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Linux-Assignment)
 * [SYS 255 Linux File Permissions](https://github.com/savannahc502/SavC-TechJournal-SYS255/wiki/SYS-255-Linux-File-Permissions)
+
+## Portfolio Item: Apply Filters to SQL Queries
+Similar to the previous portfolio item, I have worked with SQL databases and queries before and completed similar, more detailed versions of the assignment in a previous class. Therefore, I have included two exemplar lab assignments as my portfolio items. These were completed in my [SEC-260 Web and App Security](https://github.com/savannahc502/SavC-TechJournal-SEC260) class.
+* [Create MySQL Database](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/Create-MySQL-Database)
+* [MYSQL and PHP Integration Lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/MySQL-and-PHP-Integration-Lab)
+* [MYSQL Prepared Statements Lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/MySQL-Prepared-Statements-Lab)
