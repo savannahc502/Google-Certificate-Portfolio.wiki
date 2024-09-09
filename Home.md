@@ -56,3 +56,7 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 * [Create MySQL Database](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/Create-MySQL-Database)
 * [MYSQL and PHP Integration Lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/MySQL-and-PHP-Integration-Lab)
 * [MYSQL Prepared Statements Lab](https://github.com/savannahc502/SavC-TechJournal-SEC260/wiki/MySQL-Prepared-Statements-Lab)
+
+
+***
+# Assests, Threats, and Vulnerabilities
