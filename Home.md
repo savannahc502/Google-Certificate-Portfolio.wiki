@@ -7,7 +7,15 @@ _Image from Google Coursera_
 
 ***
 # Foundations of Cybersecurity
-The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College. 
+The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College.
+
+Topics Covered:
+* Security incidents' impacts on business operations
+* Understanding entry-level cybersecurity analyst responsibilities 
+* CISSP eight security domains.
+* Security domains, frameworks, and controls identification 
+* Cyberethics 
+* Common cybersecurity tools overview 
 
 ***
 # Play It Safe: Manage Security Risks
