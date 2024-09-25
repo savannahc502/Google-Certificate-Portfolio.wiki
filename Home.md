@@ -76,3 +76,7 @@ Given a fictional scenario of a business owner who needs to catalog all devices 
 ## Activity: Score Risks Based on their Likelihood and Severity
 Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. 
 * [Risk Assessment Practice.pdf](https://github.com/user-attachments/files/17130935/Activity_.Score.Risks.Based.on.their.Likelihood.and.Severity.pdf)
+
+## Activity: Determine Appropriate Data Handling Practices
+Given a fictional incident summary, I had to determine the issues that contributed to the incident and how the principle of least privilege could have prevented it. Coursera provided the template, my writing is in green text. 
+* [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
