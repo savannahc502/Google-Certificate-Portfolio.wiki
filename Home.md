@@ -68,6 +68,7 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 
 ***
 # Assests, Threats, and Vulnerabilities
+Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption. 
 
 ## Activity: Classify the Assets Connected to a Home Network
 Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. 
