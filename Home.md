@@ -70,6 +70,9 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 # Assests, Threats, and Vulnerabilities
 
 ## Activity: Classify the Assets Connected to a Home Network
-Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. The first three assets were completed by Coursera. 
+Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. 
 * [Asset Classification Spreadsheet.pdf](https://github.com/user-attachments/files/17130441/Activity_.Classify.the.Assets.Connected.to.a.Home.Network.-.Sheet1.pdf)
 
+## Activity: Score Risks Based on their Likelihood and Severity
+Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. 
+* [Risk Assessment Practice.pdf](https://github.com/user-attachments/files/17130935/Activity_.Score.Risks.Based.on.their.Likelihood.and.Severity.pdf)
