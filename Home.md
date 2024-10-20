@@ -81,3 +81,21 @@ Given a fictional business operation scenario, I completed a simplified risk ass
 ## Activity: Determine Appropriate Data Handling Practices
 Given a fictional incident summary, I had to determine the issues that contributed to the incident and how the principle of least privilege could have prevented it. Coursera provided the template, my writing is in green text. 
 * [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
+
+## Lab Activity: Decrypt and Encrypted Message
+In this lab I used basic Linux commands to decrypt a file that was hidden using a ceasar cipher file. Below are the commands I had to learn and run to compelte the task. 
+```
+ls /home/analyst
+cat README.txt # reading the file
+cd caesar # switch directories
+ls -a # shows hidden files
+cat .leftShift3
+cat .leftShift3 | tr "d-za-cD-ZA-C" "a-zA-Z" # ceasar chiper shift 
+cd ~ # return to home directory
+cd /home/analyst
+openssl aes-256-cbc -pbkdf2 -a -d -in Q1.encrypted -out Q1.recovered -k ettubrute  # decryption line found in the ceasar chiper file
+ls
+cat Q1.recovered
+```
+
+While I have used OpenSSL in more complex ways before, it's always interesting to play around with it on fun activities like this. 
