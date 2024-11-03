@@ -119,3 +119,17 @@ cat file2hash # #read the hash output files
 
 cmp file1hash file2hash #The output of the cmp command indicates that the hashes differ at the first character in the first line. 
 ```
+
+## Portfolio Item: Vulnerability Assessment
+I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before, and I have practiced using frameworks such as the NIST-800. 
+
+***
+# Sound the Alarm: Detection and Response
+
+
+***
+# Automate Cybersecurity Tasks with Python
+
+
+***
+# Put It to Work: Prepare for Cybersecurity Jobs
