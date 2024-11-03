@@ -99,3 +99,23 @@ cat Q1.recovered
 ```
 
 While I have used OpenSSL in more complex ways before, it's always interesting to play around with it on fun activities like this. 
+
+## Activity: Create and Compare Hash Values
+In this lab, I used a series of Linux commands to generate hash values of two files with seemingly same content and compared them to prove they were different. 
+
+```
+ls
+cat file1.txt
+cat file2.txt #both files appear to have the same content
+
+sha256sum file1.txt
+sha256sum file2.txt #the hash outputs are different
+
+sha256sum file1.txt >> file1hash
+sha256sum file2.txt >> file2hash #save the hash outputs 
+
+cat file1hash
+cat file2hash # #read the hash output files
+
+cmp file1hash file2hash #The output of the cmp command indicates that the hashes differ at the first character in the first line. 
+```
