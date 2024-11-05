@@ -119,7 +119,7 @@ Suricata uses signatures analysis, which is a detection method used to find even
 
 This lab provided an opportunity to explore the Suricata tool in a Linux console with guided commands and prompts for exploration. I learned how to create custom rules and run them in Suricata, monitor traffic captured in a packet capture file, and examine the fast.log and eve.json output.
 
-# Lab Activity: Query Splunk
+## Lab Activity: Query Splunk
 Recently, I completed the Splunk Core Certified User training modules as a part of a previous internship. I have provided a PDF of my learning transcript. 
 * [Splunk Certified Core User Trainings.pdf](https://github.com/user-attachments/files/17628639/Splunk.Certified.Core.User.Trainings.pdf)
 
