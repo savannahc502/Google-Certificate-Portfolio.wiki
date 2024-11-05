@@ -103,6 +103,8 @@ Topics Covered:
 * Interpret logs and alerts (IDS, Splunk)
 
 ## Portfolio Activity: Document an Incident with an Incident Handler's Journal
+An incident handler's journal is a form of documentation used in incident response that records past incidents, threats, and notes to help guide a professional in future events. This activity had me write a small entry for a incident journal based on a fictional scenario. 
+* [Savannah C's Incident Handler Journal Entry #1](https://github.com/user-attachments/files/17626650/Ciak.Incident.Handler.s.Journal.pdf)
 
 ***
 # 7. Automate Cybersecurity Tasks with Python
