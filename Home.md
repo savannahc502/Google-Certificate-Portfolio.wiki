@@ -117,7 +117,7 @@ Suricata is an open-source network analysis and threat detection software. Suric
 
 Suricata uses signatures analysis, which is a detection method used to find events of interest. Signatures consist of three components: Action, Header, Rule Options. 
 
-This lab provided an opportunity to explore the Suricata tool in a Linux console with guided commands and prompts for exploration.
+This lab provided an opportunity to explore the Suricata tool in a Linux console with guided commands and prompts for exploration. I learned how to create custom rules and run them in Suricata, monitor traffic captured in a packet capture file, and examine the fast.log and eve.json output.
 
 ***
 # 7. Automate Cybersecurity Tasks with Python
