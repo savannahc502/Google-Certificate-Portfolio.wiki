@@ -101,9 +101,9 @@ Course six builds upon course five -- which covered assets, threats, and vulnera
 
 Topics Covered:
 * Incident response lifecycle
-* Monitor and analyze network traffic (Wireshark, tcpdump)
+* Monitor and analyze network traffic (SIEM, Wireshark, tcpdump)
 * Processes and Procedures
-* Interpret logs and alerts (SIEM, Splunk)
+* Interpret logs and alerts (IDS, Splunk)
 
 ***
 # 7. Automate Cybersecurity Tasks with Python
