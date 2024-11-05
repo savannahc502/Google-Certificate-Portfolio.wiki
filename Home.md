@@ -125,7 +125,7 @@ Recently, I completed the Splunk Core Certified User training modules as a part 
 
 ***
 # 7. Automate Cybersecurity Tasks with Python
-
+I have completed an [Introduction to Python](https://github.com/savannahc502/SavC-TechJournal-CSI160/wiki) three-credit course at Champlain College previously, so I have had experience with the topics covered in this course before. 
 
 ***
 # 8. Put It to Work: Prepare for Cybersecurity Jobs
