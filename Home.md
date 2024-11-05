@@ -107,7 +107,7 @@ An incident handler's journal is a form of documentation used in incident respon
 * [Savannah C's Incident Handler Journal Entry #1](https://github.com/user-attachments/files/17626650/Ciak.Incident.Handler.s.Journal.pdf)
 
 ## Lab Activity: Analyze a Packet
-This activity required me to analyze a packet manually. Coursera provided a Windows VM and a sample .pcap file to complete the lab. Some instructions guided the user to some simple packet analysis questions.
+This activity required me to analyze a packet with Wireshark and tcpdump. Coursera provided a Windows VM and a sample .pcap file to complete the Wireshark lab. Some instructions guided the user to some simple packet analysis questions.
 
 I have also completed many activities and labs with network analyzers, all of which are documented on my [Networking Protocols class at Champlain College wiki page](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki)
 
