@@ -113,7 +113,9 @@ This activity required me to analyze a packet with Wireshark and tcpdump. Course
 I have also completed many activities and labs with network analyzers, all of which are documented on my [Networking Protocols class at Champlain College wiki page](https://github.com/savannahc502/SavC-TechJournal-NET215/wiki)
 
 ## Lab Activity: Examine alerts, logs, and rules with Suricata 
-Suricata is an open-source network analysis and threat detection software. Suricata is a type of NIDS (Network Intrusion Detection System) that provides IDS, IPS, and NSM services. Suricata uses signatures analysis, which is a detection method used to find events of interest. Signatures consist of three components: Action, Header, Rule Options. 
+Suricata is an open-source network analysis and threat detection software. Suricata is a type of NIDS (Network Intrusion Detection System) that provides IDS, IPS, and NSM services. 
+
+Suricata uses signatures analysis, which is a detection method used to find events of interest. Signatures consist of three components: Action, Header, Rule Options. 
 
 This lab provided an opportunity to explore the Suricata tool in a Linux console with guided commands and prompts for exploration.
 
