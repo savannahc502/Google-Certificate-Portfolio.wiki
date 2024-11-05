@@ -75,8 +75,8 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption, complete risk and vulnerability assessments, learn about common threats in cybersecurity. 
 
 ## Activity: Classify the Assets Connected to a Home Network
-Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. [
-* Asset Classification Spreadsheet.pdf](https://github.com/user-attachments/files/17130441/Activity_.Classify.the.Assets.Connected.to.a.Home.Network.-.Sheet1.pdf)
+Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classifythree potential assets. Coursera completed the first three assets. 
+* [Asset Classification Spreadsheet.pdf](https://github.com/user-attachments/files/17130441/Activity_.Classify.the.Assets.Connected.to.a.Home.Network.-.Sheet1.pdf)
 
 ## Activity: Score Risks Based on their Likelihood and Severity
 Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. 
