@@ -6,7 +6,7 @@ I completed the ***Google Cybersecurity Professional Certificate*** between June
 _Image from Google Coursera_
 
 ***
-# Foundations of Cybersecurity
+# 1. Foundations of Cybersecurity
 The first course of this program provided an overview of cybersecurity terminology, vulnerabilities, frameworks, and tools. The material was similar to what I learned in my ***Cybersecurity Fundamentals***, ***Network Protocols***, and ***System Fundamentals*** classes I took my first year at Champlain College.
 
 Topics Covered:
@@ -18,7 +18,7 @@ Topics Covered:
 * Common cybersecurity tools overview 
 
 ***
-# Play It Safe: Manage Security Risks
+# 2. Play It Safe: Manage Security Risks
 The second course of this program provided materials to study various cybersecurity frameworks and tools that are used in the industry to mitigate risk and protect information. 
 * Frameworks: CISSP's eight security domains, CIA Triad, NIST Frameworks
 * Security Audits: Common internal elements, principles, and implementation of frameworks
@@ -31,7 +31,7 @@ Module two of this course provided a practice scenario and risk assessment so th
 * [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
 
 ***
-# Connect and Protect: Networks and Network Security
+# 3. Connect and Protect: Networks and Network Security
 The second course of this program provided materials and activities to study networks and security measures used in the industry to mitigate risk and protect information. Topics covered include:
 * Structure of a network
 * Network Protocols
@@ -51,7 +51,7 @@ The third portfolio item of this course required me to analyze a fictional netwo
 * [Portfolio Activity #3: Network Incident Report.pdf](https://github.com/user-attachments/files/16643116/Portfolio.Activity.3.pdf)
 
 ***
-# Tools of the Trade: Linux and SQL
+# 4. Tools of the Trade: Linux and SQL
 Course four provided an overview of operating systems and their relationship to applications & hardware. Additionally, I completed labs and readings on the Linux OS/CLI and used SQL to query databases. 
 
 ## Portfolio Item: File Permissions in Linux
@@ -67,7 +67,7 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 
 
 ***
-# Assests, Threats, and Vulnerabilities
+# 5. Assests, Threats, and Vulnerabilities
 Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption. 
 
 ## Activity: Classify the Assets Connected to a Home Network
@@ -124,12 +124,12 @@ cmp file1hash file2hash #The output of the cmp command indicates that the hashes
 I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before, and I have practiced using frameworks such as the NIST-800. 
 
 ***
-# Sound the Alarm: Detection and Response
+# 6. Sound the Alarm: Detection and Response
 
 
 ***
-# Automate Cybersecurity Tasks with Python
+# 7. Automate Cybersecurity Tasks with Python
 
 
 ***
-# Put It to Work: Prepare for Cybersecurity Jobs
+# 8. Put It to Work: Prepare for Cybersecurity Jobs
