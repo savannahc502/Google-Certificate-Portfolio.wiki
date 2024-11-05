@@ -93,7 +93,7 @@ In this lab I used basic Linux commands to decrypt a file that was hidden using 
 In this lab, I used a series of Linux commands to generate hash values of two files with seemingly same content and compared them to prove they were different. 
 
 ## Portfolio Item: Vulnerability Assessment
-I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before, and I have practiced using frameworks such as the NIST-800. 
+I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before and practiced using frameworks such as the NIST-800. 
 
 ***
 # 6. Sound the Alarm: Detection and Response
