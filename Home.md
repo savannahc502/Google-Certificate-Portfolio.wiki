@@ -20,6 +20,8 @@ Topics Covered:
 ***
 # 2. Play It Safe: Manage Security Risks
 The second course of this program provided materials to study various cybersecurity frameworks and tools that are used in the industry to mitigate risk and protect information. 
+
+Topics Covered:
 * Frameworks: CISSP's eight security domains, CIA Triad, NIST Frameworks
 * Security Audits: Common internal elements, principles, and implementation of frameworks
 * Security Tools: SIEM dashboards & Logs, Vulnerability Scanners, and IDS 
@@ -32,7 +34,9 @@ Module two of this course provided a practice scenario and risk assessment so th
 
 ***
 # 3. Connect and Protect: Networks and Network Security
-The second course of this program provided materials and activities to study networks and security measures used in the industry to mitigate risk and protect information. Topics covered include:
+The second course of this program provided materials and activities to study networks and security measures used in the industry to mitigate risk and protect information.
+
+Topics Covered:
 * Structure of a network
 * Network Protocols
 * Network Attacks
@@ -68,7 +72,7 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 
 ***
 # 5. Assests, Threats, and Vulnerabilities
-Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption. 
+Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption, complete risk and vulnerability assessments, learn about common threats in cybersecurity. 
 
 ## Activity: Classify the Assets Connected to a Home Network
 Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. 
