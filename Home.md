@@ -71,7 +71,7 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 
 
 ***
-# 5. Assests, Threats, and Vulnerabilities
+# 5. Assets, Threats, and Vulnerabilities
 Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption, complete risk and vulnerability assessments, learn about common threats in cybersecurity. 
 
 ## Activity: Classify the Assets Connected to a Home Network
@@ -97,7 +97,13 @@ I have performed vulnerability assessments for my [Information Assurance](https:
 
 ***
 # 6. Sound the Alarm: Detection and Response
+Course six builds upon course five -- which covered assets, threats, and vulnerabilities -- and shows how cybersecurity professionals detect and respond to incidents. 
 
+Topics Covered:
+* Incident response lifecycle
+* Monitor and analyze network traffic (Wireshark, tcpdump)
+* Processes and Procedures
+* Interpret logs and alerts (SIEM, Splunk)
 
 ***
 # 7. Automate Cybersecurity Tasks with Python
