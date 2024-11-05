@@ -131,3 +131,6 @@ One thing I would like to improve on is regular expressions, as they were confus
 
 ***
 # 8. Put It to Work: Prepare for Cybersecurity Jobs
+The final course in this program provided guidance on when to escalate a security incident, how to engage with the cyber community, how to apply and interview for jobs, and an overview of AI skills. 
+
+This was a shorter and less technical course, and provided a nice wrap to the content learned thus far!
