@@ -74,6 +74,13 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 # 5. Assets, Threats, and Vulnerabilities
 Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption, complete risk and vulnerability assessments, learn about common threats in cybersecurity. 
 
+Topics Covered:
+* Classify assets
+* Analyze an attack surface
+* Encryption and Decryption (hash comparison on Linux)
+* Identify threats
+* Threat modeling process
+
 ## Activity: Score Risks Based on their Likelihood and Severity
 Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. 
 * [Risk Assessment Practice.pdf](https://github.com/user-attachments/files/17130935/Activity_.Score.Risks.Based.on.their.Likelihood.and.Severity.pdf)
