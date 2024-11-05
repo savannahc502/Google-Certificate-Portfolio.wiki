@@ -83,42 +83,10 @@ Given a fictional incident summary, I had to determine the issues that contribut
 * [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
 
 ## Lab Activity: Decrypt and Encrypted Message
-In this lab I used basic Linux commands to decrypt a file that was hidden using a ceasar cipher file. Below are the commands I had to learn and run to compelte the task. 
-```
-ls /home/analyst
-cat README.txt # reading the file
-cd caesar # switch directories
-ls -a # shows hidden files
-cat .leftShift3
-cat .leftShift3 | tr "d-za-cD-ZA-C" "a-zA-Z" # ceasar chiper shift 
-cd ~ # return to home directory
-cd /home/analyst
-openssl aes-256-cbc -pbkdf2 -a -d -in Q1.encrypted -out Q1.recovered -k ettubrute  # decryption line found in the ceasar chiper file
-ls
-cat Q1.recovered
-```
-
-While I have used OpenSSL in more complex ways before, it's always interesting to play around with it on fun activities like this. 
+In this lab I used basic Linux commands to decrypt a file that was hidden using a ceasar cipher file. While I have used OpenSSL in more complex ways before, it's always interesting to play around with it on fun activities like this. 
 
 ## Activity: Create and Compare Hash Values
 In this lab, I used a series of Linux commands to generate hash values of two files with seemingly same content and compared them to prove they were different. 
-
-```
-ls
-cat file1.txt
-cat file2.txt #both files appear to have the same content
-
-sha256sum file1.txt
-sha256sum file2.txt #the hash outputs are different
-
-sha256sum file1.txt >> file1hash
-sha256sum file2.txt >> file2hash #save the hash outputs 
-
-cat file1hash
-cat file2hash # #read the hash output files
-
-cmp file1hash file2hash #The output of the cmp command indicates that the hashes differ at the first character in the first line. 
-```
 
 ## Portfolio Item: Vulnerability Assessment
 I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before, and I have practiced using frameworks such as the NIST-800. 
