@@ -100,7 +100,8 @@ Topics Covered:
 * Incident response lifecycle
 * Monitor and analyze network traffic (SIEM, Wireshark, tcpdump)
 * Processes and Procedures
-* Interpret logs and alerts (IDS, Splunk)
+* IDS systems (Suricata)
+* Interpret logs and alerts (Splunk, Chronicle)
 
 ## Portfolio Activity: Document an Incident with an Incident Handler's Journal
 An incident handler's journal is a form of documentation used in incident response that records past incidents, threats, and notes to help guide a professional in future events. This activity had me write a small entry for a incident journal based on a fictional scenario. 
