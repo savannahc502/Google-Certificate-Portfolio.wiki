@@ -105,6 +105,8 @@ Topics Covered:
 * Processes and Procedures
 * Interpret logs and alerts (IDS, Splunk)
 
+## Portfolio Activity: Document an Incident with an Incident Handler's Journal
+
 ***
 # 7. Automate Cybersecurity Tasks with Python
 
