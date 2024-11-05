@@ -90,7 +90,7 @@ Given a fictional incident summary, I had to determine the issues that contribut
 * [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
 
 ## Portfolio Item: Vulnerability Assessment
-I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before and practiced using frameworks such as the NIST-800. 
+I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before and practiced using frameworks such as the NIST-800. My portfolio of work in this class is very applicable to the course content. 
 
 ***
 # 6. Sound the Alarm: Detection and Response
