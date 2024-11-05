@@ -29,7 +29,8 @@ Topics Covered:
 * Playbooks: Their purpose and how to utilize them to identify threats, risks, and vulnerabilities 
 
 ## Portfolio Item: Security Audit
-Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
+Module two of this course provided a practice scenario and risk assessment so that I could complete a security audit checklist (utilizing the template provided in the course). I summarized the security control and compliance gaps at the end of the checklist. 
+* [Savannah C's Portfolio Controls and Compliance Checklist.pdf](https://github.com/user-attachments/files/15906933/My.Portfolio.Controls.and.Compliance.Checklist.pdf)
 
 ***
 # 3. Connect and Protect: Networks and Network Security
@@ -42,13 +43,16 @@ Topics Covered:
 * Security Hardening
 
 ## Activity: Analyze Network Attacks
-I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**Wireshark TCP/HTTP log**_ and complete a short incident report. [Analyze Network Attacks Incident Report.pdf](https://github.com/user-attachments/files/16642461/Analyze.Network.Attacks.Incident.Report.pdf)
+I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**Wireshark TCP/HTTP log**_ and complete a short incident report. 
+* [Analyze Network Attacks Incident Report.pdf](https://github.com/user-attachments/files/16642461/Analyze.Network.Attacks.Incident.Report.pdf)
 
 ## Activity: Apply OS Hardening Techniques
-I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**tcpdump log**_ and complete a short incident report. [Cybersecurity Incident Report Apply OS Hardening Techniques.pdf](https://github.com/user-attachments/files/16642930/Cybersecurity.Incident.Report.Apply.OS.Hardening.Techniques.pdf)
+I was given a fictional cybersecurity scenario and completed an incident report. To complete the report, I had to read a provided _**tcpdump log**_ and complete a short incident report. 
+* [Cybersecurity Incident Report Apply OS Hardening Techniques.pdf](https://github.com/user-attachments/files/16642930/Cybersecurity.Incident.Report.Apply.OS.Hardening.Techniques.pdf)
 
 ## Portfolio Item: NIST Cybersecurity Framework & Incident Reporting
-The third portfolio item of this course required me to analyze a fictional network incident using the NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover) to create a brief cybersecurity incident report. [Portfolio Activity #3: Network Incident Report.pdf](https://github.com/user-attachments/files/16643116/Portfolio.Activity.3.pdf)
+The third portfolio item of this course required me to analyze a fictional network incident using the NIST Cybersecurity Framework (Identify, Protect, Detect, Respond, Recover) to create a brief cybersecurity incident report. 
+* [Portfolio Activity #3: Network Incident Report.pdf](https://github.com/user-attachments/files/16643116/Portfolio.Activity.3.pdf)
 
 ***
 # 4. Tools of the Trade: Linux and SQL
@@ -71,19 +75,16 @@ Similar to the previous portfolio item, I have worked with SQL databases and que
 Course five of this program covered the interconnected nature of assets, threats, and vulnerabilities. I also completed labs to practice classic cipher encryption/decryption, complete risk and vulnerability assessments, learn about common threats in cybersecurity. 
 
 ## Activity: Classify the Assets Connected to a Home Network
-Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. [Asset Classification Spreadsheet.pdf](https://github.com/user-attachments/files/17130441/Activity_.Classify.the.Assets.Connected.to.a.Home.Network.-.Sheet1.pdf)
+Given a fictional scenario of a business owner who needs to catalog all devices on his home network, my objective was to identify and classify three potential assets. Coursera completed the first three assets. [
+* Asset Classification Spreadsheet.pdf](https://github.com/user-attachments/files/17130441/Activity_.Classify.the.Assets.Connected.to.a.Home.Network.-.Sheet1.pdf)
 
 ## Activity: Score Risks Based on their Likelihood and Severity
-Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. [Risk Assessment Practice.pdf](https://github.com/user-attachments/files/17130935/Activity_.Score.Risks.Based.on.their.Likelihood.and.Severity.pdf)
+Given a fictional business operation scenario, I completed a simplified risk assessment by evaluating vulnerabilities by their likelihood and severity. Coursera provided the template -- I completed the likelihood, severity, and priority categories. 
+* [Risk Assessment Practice.pdf](https://github.com/user-attachments/files/17130935/Activity_.Score.Risks.Based.on.their.Likelihood.and.Severity.pdf)
 
 ## Activity: Determine Appropriate Data Handling Practices
-Given a fictional incident summary, I had to determine the issues that contributed to the incident and how the principle of least privilege could have prevented it. Coursera provided the template, my writing is in green text. [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
-
-## Lab Activity: Decrypt and Encrypted Message
-In this lab I used basic Linux commands to decrypt a file that was hidden using a ceasar cipher file. While I have used OpenSSL in more complex ways before, it's always interesting to play around with it on fun activities like this. 
-
-## Activity: Create and Compare Hash Values
-In this lab, I used a series of Linux commands to generate hash values of two files with seemingly same content and compared them to prove they were different. 
+Given a fictional incident summary, I had to determine the issues that contributed to the incident and how the principle of least privilege could have prevented it. Coursera provided the template, my writing is in green text. 
+* [Data Handling and Least Privilege Assessment.pdf](https://github.com/user-attachments/files/17131485/Activity_.Determine.Appropriate.Data.Handling.Practices.pdf)
 
 ## Portfolio Item: Vulnerability Assessment
 I have performed vulnerability assessments for my [Information Assurance](https://github.com/savannahc502/SavC-TechJournal-SEC345/wiki) class before and practiced using frameworks such as the NIST-800. 
